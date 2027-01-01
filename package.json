@@ -17,7 +17,7 @@
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
     "react-scripts": "5.0.1",
-    "sass": "^1.108.2"
+    "sass": "^2.3.0"
   },
   "devDependencies": {
     "@babel/eslint-parser": "^8.1.8",
